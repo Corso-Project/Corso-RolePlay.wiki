@@ -1,0 +1,1 @@
+Copyright &copy; 2016 [eXeGOODER](https://vk.com/exegooder)
