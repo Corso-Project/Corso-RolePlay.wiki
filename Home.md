@@ -1,4 +1,4 @@
-# Энциклопедия Play4Free Simulator/RolePlay
+# Энциклопедия Corso RolePlay
 
 ### MySQL
 * [[Подключение базы данных]]
